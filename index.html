@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Movie Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎬 Anjan's Movie Finder</h1>
+
+<div class="search-bar">
+
+<span class="search-icon">🔍</span>
+
+<input id="searchInput" placeholder="Search movies..." autocomplete="off">
+
+<span id="clearBtn">✖</span>
+
+</div>
+
+<button onclick="searchMovie()">Search</button>
+
+</div>
+
+<div id="loading">Loading...</div>
+
+<div id="movies"></div>
+
+<div id="popup">
+<div id="popupContent"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
